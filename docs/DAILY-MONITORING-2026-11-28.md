@@ -45,3 +45,10 @@ GitHub open-PR search returned two open PRs: #139 and #143.
 - No database, schema, RLS, migration, Supabase settings or secrets changed; no SQL requested.
 - No paid services/credits used; no APK built.
 - Next: obtain/inspect Cloudflare Preview failure details for builds `1f3620aa...` and `cf29ed13...`; sync PR #139 with main and rerun exact-head browser/Preview checks; only merge/deploy after all required checks are green and the verified head is unchanged. Keep subscription and Mining-agent claims bounded to verified implementations.
+
+
+## Follow-up after checkpoint commit — 28 Nov 2026, 18:20 UTC
+- Checkpoint commit created on the PR #143 branch: `ac51a0b0b74ff5e6498af19b706821dd4f349897`.
+- New browser run #908 / ID `46175114642` is associated with this exact head. At the last poll it remained `in_progress`; Worker/static validation and the migration-safety step had passed, while the Playwright browser suite was still running. No final result is claimed yet.
+- Cloudflare bot reported Preview failure for exact head `ac51a0b`: build `f85d9fef-64bd-4f4f-b716-5a0aba629ffe`, timestamp 2026-11-28 18:19:03 UTC. The private log is not accessible through the connected GitHub interface.
+- PR #143 remains open; no merge or production deploy was performed.
