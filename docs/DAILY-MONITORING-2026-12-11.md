@@ -3,7 +3,7 @@
 ## Repository / main
 - Repository: Vasilecatalinprodan-tech/Dr.-Vas-AI; default branch: main.
 - Main SHA immediately before this checkpoint: `a78d4ce2231aeac4f4ecda32ab6e9684767dc8df`, dated 2026-12-10 18:41:18Z.
-- Checkpoint commit (verified after publication): `85569f5414000f30eef2c4c47f467b7470ea684f`, dated 2026-12-11 18:23:16Z. This documentation-only commit is the latest verified main head after checkpoint publication.
+- Checkpoint publication commit: `85569f5414000f30eef2c4c47f467b7470ea684f` (18:23:16Z). Follow-up documentation correction commit and latest verified main head: `032a5a288a8a859e2dadf61e3169da77cfa30be8` (18:23:27Z). Both commits are documentation-only.
 - Combined classic statuses for the pre-checkpoint main SHA: empty. Push workflow runs for that SHA: none. Absence of runs is not a passing CI result.
 - Current deploy workflow: `.github/workflows/deploy-worker.yml`, blob SHA `755520459ccec3dcb7bfda254b2623bb0dbc4f71`.
 
